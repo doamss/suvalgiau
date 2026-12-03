@@ -189,6 +189,12 @@ carbs, 79 g fat, 38 g fibre**; cooked ≈ 1.45 kg (estimate, not weighed) → **
 11.6 g protein, 16.9 g carbs, 5.4 g fat, 2.7 g fibre**. NOVA 3 (cheese), ~72. Lighter: swap half the
 cream for Greek yoghurt or blended curd (stir in off the heat) → ≈ −200 kcal per pot, +15 g protein.
 
+Turkey version (made 2026-12-03): 350 g wholegrain pasta (dry), 5 g oil, 650 g turkey breast, 125 g
+mushrooms, 72 g onion, 135 g pepper, 330 ml Pilos cream (fat % not stated — assumed 30 %; pure cream,
+no additives). Whole pot ≈ **3010 kcal, 208 g protein, 257 g carbs, 120 g fat, 33 g fibre**; cooked
+≈ 1.8 kg (estimate) → **per 100 g ≈ 166 kcal, 11.5 g protein, 14 g carbs, 6.6 g fat, 1.8 g fibre**.
+The cream is ~1/3 of the pot's calories: with 10 % cream ≈ −570 kcal per pot (~135 kcal/100 g).
+
 ### Beef, red lentil & wholegrain pasta stew (his favourite; cooked 2026-11-17)
 Whole pot: 800 g beef 15 %, 158 g red lentils (dry), 150 g wholegrain pasta (dry), 150 g mushrooms,
 250 g carrots, 61 g onion, 13 g garlic, 127 g pepper, 10 g olive oil, 2 Natur Compagnie stock cubes
