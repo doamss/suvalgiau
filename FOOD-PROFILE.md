@@ -47,6 +47,11 @@ strength sessions a little.
 - Planned small treats are fine (e.g. 1/5 of a cake slice); judge entries relative to targets — don't
   call a good dish "the weakest" just because it scored lowest on a clean day.
 - Mild hunger is acceptable; push extra food only when the deficit heads past ~500 kcal.
+- **Protein fixes must fit the meal (stated 2026-12-10).** Don't bolt curd onto a savoury dish ("soup +
+  150 g curd" sounded weird to him). Curd/yoghurt belong in sweet bowls, dips or as a separate snack.
+  For soup: cook the protein into it (red lentils blended in, shredded chicken, white beans), or serve
+  it beside it the normal way (2–3 boiled eggs, a chicken breast, rye with eggs). Name a swap he would
+  actually eat at that table.
 - **Ultra-processed food (stated 2026-10-23):** avoids UPF where he reasonably can, but it is not a
   hard rule. Prefer NOVA 1–3 ingredients; name any NOVA 4 ingredient in a recipe and offer a
   less-processed swap (e.g. traditionally brewed soy sauce, plain spices instead of stock cubes).
