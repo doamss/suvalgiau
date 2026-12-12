@@ -233,6 +233,13 @@ kcal / 43 g protein. Weigh the empty pot once to pin the cooked weight.
 - **2026-11-01:** cravings and snacking harder to resist for ~a week (after ~6 weeks of deficit);
   he links it to skimming only the numbers, not the coaching notes. Lean on pre-planned snacks
   (curd/skyr + berries) and a fixed eating plan per day rather than willpower.
+- **2026-12-12: slipping again** ("it was tough recently, don't know why"; afraid of regaining). Data
+  points to three drivers, not willpower: (1) **big deficit the day before** (12-11 run day, ~890 kcal
+  deficit) → hungry next day; (2) **long gaps with no protein** on days out (13:00–19:00 on 12-12) →
+  evening "hangry" grazing; (3) **trigger food in the house** (a garlic baguette eaten across 4 entries
+  in 3 days, ~1000 kcal) and kids' leftovers/cinema popcorn. Agreed fixes: run days eat ~2300–2400;
+  carry a protein snack on days out and eat it by ~16:00; don't keep garlic baguette/white bread at
+  home; kids' leftovers go in the bin, not in him; at the cinema nothing unless pre-decided.
 - **2026-11-17 → ongoing: has a cold** (HRV 71 → 47 by 11-19, resting HR up to 49). No strength
   training until it passes; walks only; eat at ~maintenance, not in a deficit.
 - **Work trip 2026-11-24 → 11-26 (Tue–Thu), Czech Republic:** restaurant lunches (sends menu photos
