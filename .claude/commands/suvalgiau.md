@@ -434,7 +434,7 @@ Write it for every user with entries today; say nothing in chat about anyone but
   To re-analyze, reject it in the app first (→ status 1) and it returns to the queue.
 - Never write the bridge key to a tracked file.
 - **Domas's product defaults.** When his note names a product without the variant, assume:
-  Žemaitijos varškė = **liesa 0,5 %** (96 kcal, 20 g protein per 100 g). An explicit variant in
+  any curd (Žemaitijos, Pilos, Dvaro…) = **liesa 0,5 %** (Žemaitijos 96 kcal, 20 g protein; Pilos ~90 kcal, ~19,5 g per 100 g). An explicit variant in
   the note always wins.
 - **Domas does not eat tomatoes.** Never suggest tomatoes or tomato-based dishes or sauces to him
   (in `coaching` or chat); offer non-tomato alternatives instead.

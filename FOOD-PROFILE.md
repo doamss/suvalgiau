@@ -38,6 +38,7 @@ strength sessions a little.
 - **No tomatoes.** Never suggest tomatoes, tomato sauce, salsa, pico de gallo, ketchup or tomato-based
   dishes. Offer non-tomato alternatives.
 - **Žemaitijos varškė** without a variant = **liesa 0,5 %** (96 kcal, 20 g protein /100 g).
+- **Any curd (varškė), any brand** (Pilos, Dvaro, Žemaitijos…) without a stated fat % = **low-fat 0,5 %** (stated 2026-12-17). Pilos 0,5 % ≈ 90 kcal, ~19,5 g protein /100 g.
 - "Amfora greek yoghurt" = Graikiška Amfora natūralus (assume 3,9 %).
 - He **weighs food** and lists every sauce he adds when cooking at home — if a sauce isn't in his
   note, it isn't in the dish.
