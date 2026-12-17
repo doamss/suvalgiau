@@ -48,6 +48,7 @@ strength sessions a little.
 - Planned small treats are fine (e.g. 1/5 of a cake slice); judge entries relative to targets — don't
   call a good dish "the weakest" just because it scored lowest on a clean day.
 - Mild hunger is acceptable; push extra food only when the deficit heads past ~500 kcal.
+- **Home schnitzels are pan-cooked in a little oil, never deep-fried (stated 2026-12-17).** Don't call them "fried"/"kepta aliejuje"; the breading still soaks up pan oil, so grade ~2,2 kcal/g cooked.
 - **Protein fixes must fit the meal (stated 2026-12-10).** Don't bolt curd onto a savoury dish ("soup +
   150 g curd" sounded weird to him). Curd/yoghurt belong in sweet bowls, dips or as a separate snack.
   For soup: cook the protein into it (red lentils blended in, shredded chicken, white beans), or serve
