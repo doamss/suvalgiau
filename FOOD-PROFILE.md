@@ -217,6 +217,15 @@ wholegrain pasta (dry), 218 g mushrooms, 190 g carrots, 102 g onion, 14 g garlic
 At an estimated ~2.2 kg cooked: **per 100 g ≈ 142 kcal, 10 g protein, 2 g fibre**; a 430 g bowl ≈ 610
 kcal / 43 g protein. Weigh the empty pot once to pin the cooked weight.
 
+### Potato and curd dumplings (bulvių ir varškės kukuliai, made 2026-12-27)
+1363 g peeled potatoes, 290 g curd 9 %, 259 g Žemaitijos curd 0,5 %, 317 g eggs (6, no shell),
+151 g potato starch. Whole batch ≈ **2730 kcal, 167 g protein, 373 g carbs, 57 g fat, 30 g fibre**.
+Cooked weight not weighed — assumed ≈ raw mass 2.38 kg: **per 100 g ≈ 115 kcal, 7 g protein,
+15.7 g carbs, 2.4 g fat, 1.3 g fibre**. NOVA 1-2, ~72. A 577 g plate + 109 g Amfora Greek yoghurt
+3,9 % ≈ 760 kcal / 50 g protein. Lighter and more protein: 400 g dumplings + ~200 g yoghurt or the
+curd-yoghurt dill sauce above ≈ 640 kcal / 46 g protein. Swapping the 9 % curd for 0,5 % saves
+~200 kcal per batch.
+
 *(Add new recipes here with the full ingredient list, total and per-100 g / per-portion nutrition.)*
 
 ## 6. Current context (update as it changes)
