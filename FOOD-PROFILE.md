@@ -88,6 +88,13 @@ strength sessions a little.
   liquid were exactly that). Low-fat versions and long cooking make it worse. Only heat them protected:
   flour/cornstarch (≥ 1 tsp per cup) and/or egg, room temperature, short time — never a long bake or a
   boil.
+- **Egg-and-milk custards curdle at the edges too (lesson, 2026-12-28 pasta bake).** A plain egg + milk
+  mix with too little egg (4 eggs per 550 ml, thinned further by meat and pepper juices) stayed watery
+  in the middle, while the edges of the glass dish scrambled into chunks the kids disliked. 190–200 °C
+  made it worse: the edges cook much faster than the centre, and egg squeezes out water past ~80 °C. For
+  bakes, use a **flour-thickened milk sauce** (béchamel-style; starch stops eggs curdling, as in Turkish
+  fırın makarna or pastitsio), keep the oven **≤ 180 °C**, and don't rely on egg alone to set a lot of
+  milk.
 
 ### Recipe format (stated 2026-10-23, example: his "Ginger-Garlic Chicken & Rice")
 
@@ -241,7 +248,7 @@ fat, 1.7 g fibre**; 1/6 (~400 g) ≈ 695 kcal, 45 g protein; 300 g ≈ 520 kcal,
 **Lesson:** the first 3 eggs + 400 ml milk reached only ~⅓ of the way up (it was scaled from VkusVill,
 which has less than half the mince and no peppers), so it was topped up with 1 egg + 150 ml milk to
 about halfway. Scale a custard-set bake's liquid to the whole filling, not the pasta.
-**Result (2026-12-28): the egg-and-milk did not set.** After ~40 min (20 min under foil at 180 °C, 12 min at 190 °C, 5+ min at 200 °C) the middle was still thin and watery with orange fat, though over 70 °C. Likely cause: too much milk for the eggs, further thinned by pepper and meat juices. **Don't reuse this method until it is fixed** (options to check against sources: more egg per milk, a flour-thickened sauce, longer bake, spoon off fat and juices).
+**Result (2026-12-28): the egg-and-milk did not set.** After ~40 min (20 min under foil at 180 °C, 12 min at 190 °C, 5+ min at 200 °C) the middle was still thin and watery with orange fat, though over 70 °C. Likely cause: too much milk for the eggs, further thinned by pepper and meat juices. The milk around the edges scrambled into chunks, cooked onto the pasta; the kids didn't like that texture. **Don't reuse this method until it is fixed** (options to check against sources: more egg per milk, a flour-thickened sauce, longer bake, spoon off fat and juices).
 
 *(Add new recipes here with the full ingredient list, total and per-100 g / per-portion nutrition.)*
 
