@@ -245,6 +245,10 @@ Whole dish ≈ **4160 kcal, 272 g protein, 292 g carbs, 197 g fat, 41 g fibre**;
 (estimate — he should weigh the dish) → **per 100 g ≈ 173 kcal, 11.3 g protein, 12.2 g carbs, 8.2 g
 fat, 1.7 g fibre**; 1/6 (~400 g) ≈ 695 kcal, 45 g protein; 300 g ≈ 520 kcal, 34 g protein. NOVA 3
 (cheese only). Lighter: spoon off fat (each tbsp ≈ −115 kcal per dish), 60 g cheese (−140 per dish).
+**Actual weights (his handwritten list, 2026-12-28):** 350 g pasta, 800 g mince 15 %, 195 g onion
+(unpeeled), 459 g peppers, 100 g Džiugas, 5 g olive oil, 400 ml milk + 3 eggs, then the 150 ml + 1 egg
+top-up → whole dish ≈ 4240 kcal, ~281 g protein; baked weight still an estimate (~2.45 kg), so per
+100 g stays ≈ **173 kcal, 11.4 g protein**. His 500 g plate = 865 kcal, 57 g protein.
 **Lesson:** the first 3 eggs + 400 ml milk reached only ~⅓ of the way up (it was scaled from VkusVill,
 which has less than half the mince and no peppers), so it was topped up with 1 egg + 150 ml milk to
 about halfway. Scale a custard-set bake's liquid to the whole filling, not the pasta.
