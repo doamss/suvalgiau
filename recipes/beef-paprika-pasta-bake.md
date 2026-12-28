@@ -9,7 +9,9 @@ tomato.*
 Equipment: Dutch oven or large frying pan, a large pot for the pasta, a **large baking dish (about
 35 × 25 cm or bigger, ~4 L)**, foil
 
-Final version, 2026-12-28, as cooked by Domas (custard topped up mid-cook). To share it, delete step 0.
+> **Known problem (2026-12-28 cook):** the egg-and-milk mix did not set. After ~40 min it was still thin and watery in the middle (over 70 °C, so cooked, but not set). Fix pending; don't share this version yet.
+
+Version cooked by Domas on 2026-12-28 (custard topped up mid-cook). To share it, delete step 0.
 
 ## Ingredients
 
