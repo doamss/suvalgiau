@@ -226,6 +226,23 @@ Cooked weight not weighed — assumed ≈ raw mass 2.38 kg: **per 100 g ≈ 115 
 curd-yoghurt dill sauce above ≈ 640 kcal / 46 g protein. Swapping the 9 % curd for 0,5 % saves
 ~200 kcal per batch.
 
+### Beef and paprika pasta bake (5–6 portions, baking dish; cooked 2026-12-28)
+Full recipe: `recipes/beef-paprika-pasta-bake.md`. Russian/Lithuanian pasta-and-mince bake
+(zapekanka / makaronų apkepas), no tomato. Whole dish (recipe amounts; actual weights not confirmed):
+800 g beef mince 15 %, 350 g wholegrain rigatoni (dry), 400 g bell peppers, 150 g onion, 2 garlic
+cloves, 2 tsp sweet paprika, ½ tsp thyme, 4 eggs, 550 ml milk 3,2 %, 100 g Gouda-type hard cheese,
+~1½ tsp salt + salted pasta water; no oil. Mince browned dry in 2 × 400 g batches, onion and peppers
+cooked in the rendered fat; pasta boiled **half the packet time**; everything in a large glass dish,
+egg-and-milk poured over, cheese on top; **180 °C, foil on 20 min, then foil off 10–15 min**.
+Whole dish ≈ **4160 kcal, 272 g protein, 292 g carbs, 197 g fat, 41 g fibre**; baked ≈ 2.4 kg
+(estimate — he should weigh the dish) → **per 100 g ≈ 173 kcal, 11.3 g protein, 12.2 g carbs, 8.2 g
+fat, 1.7 g fibre**; 1/6 (~400 g) ≈ 695 kcal, 45 g protein; 300 g ≈ 520 kcal, 34 g protein. NOVA 3
+(cheese only). Lighter: spoon off fat (each tbsp ≈ −115 kcal per dish), 60 g cheese (−140 per dish).
+**Lesson:** the first 3 eggs + 400 ml milk reached only ~⅓ of the way up (it was scaled from VkusVill,
+which has less than half the mince and no peppers), so it was topped up with 1 egg + 150 ml milk to
+about halfway. Scale a custard-set bake's liquid to the whole filling, not the pasta.
+**Result: not yet reported** (check whether the top pasta softened and the middle set).
+
 *(Add new recipes here with the full ingredient list, total and per-100 g / per-portion nutrition.)*
 
 ## 6. Current context (update as it changes)
